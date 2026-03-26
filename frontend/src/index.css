@@ -1,0 +1,39 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:        #f3f4f9;
+  --surface:   #ffffff;
+  --surface2:  #f8f9fc;
+  --border:    #e2e5f0;
+  --text:      #0f1220;
+  --muted:     #6b7280;
+  --accent:    #0ea5e9;
+  --accent-h:  #0284c7;
+  --accent-bg: #e0f2fe;
+  --purple:    #7c3aed;
+  --purple-bg: #f5f3ff;
+  --green:     #16a34a;
+  --green-bg:  #dcfce7;
+  --yellow:    #ca8a04;
+  --yellow-bg: #fef9c3;
+  --orange:    #ea580c;
+  --orange-bg: #ffedd5;
+  --red:       #dc2626;
+  --red-bg:    #fee2e2;
+  --shadow:    0 1px 12px rgba(0,0,0,0.07);
+  --shadow-lg: 0 4px 24px rgba(0,0,0,0.10);
+  --radius:    12px;
+  --font:      'Inter', sans-serif;
+  --mono:      'JetBrains Mono', monospace;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  min-height: 100vh;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+input, textarea, select, button { font-family: var(--font); }
